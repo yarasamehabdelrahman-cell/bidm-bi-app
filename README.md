@@ -20,4 +20,8 @@ This dashboard turns raw transactional retail data (`data/sales.csv`) into an in
 ## Live Demo
 - **Streamlit Community Cloud URL:** `https://bidm-bi-app-ftwtrtwpfuppws3bfnh7sf.streamlit.app/`
 - **GitHub Repository:** `https://github.com/yarasamehabdelrahman-cell/bidm-bi-app`
+## Actionable Business Recommendations
+1. **Protect Profit Margins on High-Sales Sub-Categories:** Monitor sub-categories with strong sales volume but lower profit margins (such as discounting-sensitive categories), and review promotional discount thresholds so higher revenue translates into stronger net profit.
+2. **Focus Retention & Upselling on Top-Performing Regions & Segments:** Target high-performing regions and customer segments (such as Consumer, Corporate, and Home Office) with tailored repeat-purchase offers and bundled products to increase order value.
+3. **Investigate Low-Margin / Loss-Making Orders Early:** Use the interactive filters, drill-down views, and exported CSV data to isolate orders or sub-categories dragging down profitability and adjust shipping, pricing, or inventory allocation accordingly.
 
